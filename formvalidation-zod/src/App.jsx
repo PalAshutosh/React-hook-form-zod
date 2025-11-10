@@ -93,7 +93,7 @@ function App() {
          <button 
          onClick={()=> setValue('firstName', 'Mafia')} 
          className='bg-red-500 hover:bg-red-600 active:bg-red-500 py-2 px-3 text-white uppercase'>
-            submit
+            Set firstName
           </button>
         <div className='my-4 p-4 bg-gray-300'>
           <h3 className='font-bold'>Form values:</h3>
